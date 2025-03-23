@@ -1,17 +1,17 @@
-?? - diamond 2.0
+18.0 - diamond 2.0
 
     makes the diamonds an actual faction
     unique ships for each house for each of the crew types
     diamond ending
     diamond sectors
 
-?? - tartarus re-revisited
+19.0 - tartarus re-revisited
 
     add a bunch of specter related events for filler beacons
     add enemy specter ships
     expand the plotline a bit (new ending maybe?)
 
-?? - Frog update
+20.0 - Frog update
 
     add the Frogs as a race
     add a normal and unique sector for the Frogs
@@ -25,14 +25,14 @@ The species is mostly communistic, there were some smaller nations with other ty
 
 The ministry, denies ever being involved with the frogs as it would be a whole scandal if they did. Once the frogs learned who the station they destroyed was from they felt the need to 'give back' to the ministry, which led them to eventually requesting to join the federation so they could offer their skills to the zoltans and their allies alike. The process is slow, however, and so they are currently a neutral faction, trying to stay out of any wars. They are very cocky though, thanks to their natural abilities, giving them higher skill caps than any other race, and so they get in a lot of skirmishes. Their technology, however, is very weak given they just reached space age, and so they frequently lose those fights and need to be rescued. However their true skills shine when something goes wrong, being great problem solvers and fantastic teachers.
 
-?? - Firefly update
+21.0 - Firefly update
 
     add the fireflies as a race
     add a normal and unique sector for the fireflies
     add fireflies ships
 
 
-?? - Deviser Update
+22.0 - Deviser Update
 
     make a sector for the deviser caste of the obelisks
     new ending?
